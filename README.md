@@ -1,10 +1,10 @@
-# Py-AI Tools
+# Py-AI Extract & Summarize
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue) ![License](https://img.shields.io/badge/License-MIT-green)
 
-**Python AI Tools Repository** – A collection of Python tools leveraging AI for practical tasks.
+**Py-AI Extract & Summarize** provides a unified command-line interface to extract and summarize content from files like PDFs, images, spreadsheets, and CSVs.  
+It combines Python utilities with AI models powered by the **OpenAI API**, helping you quickly turn raw documents into clear, usable insights.
 
-This repository contains lightweight, easy-to-use tools to get you started with AI development in Python.  
 This repository is powered by: [Py.ai](https://py.ai)
 
 ---
