@@ -1,8 +1,8 @@
-# Py-AI Extract & Summarize
+# PyAI Extract & Summarize
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue) ![License](https://img.shields.io/badge/License-MIT-green)
 
-**Py-AI Extract & Summarize** provides a unified command-line interface to extract and summarize content from files like PDFs, images, spreadsheets, and CSVs.  
+**PyAI Extract & Summarize** provides a unified command-line interface to extract and summarize content from files like PDFs, images, spreadsheets, and CSVs.  
 It combines Python utilities with AI models powered by the **OpenAI API**, helping you quickly turn raw documents into clear, usable insights.
 
 This repository is powered by: [Py.ai](https://py.ai)
@@ -23,8 +23,8 @@ This repository is powered by: [Py.ai](https://py.ai)
 Clone this repository:
 
 ```bash
-git clone git@github.com:cedsic/py-ai.git
-cd py-ai
+git clone git@github.com:cedsic/pyai-extract-summarize.git
+cd py_ai
 ```
 
 Create a virtual environment and install dependencies:
@@ -128,8 +128,7 @@ py-ai summarize /path/to/file.xlsx --max-chars 800
 
 ## Contributing
 
-At this time, this repository is **not accepting external contributions**.  
-We may consider contributions in the future, so stay tuned!
+We welcome contributions! See [Contributing](https://github.com/cedsic/pyai-extract-summarize?tab=contributing-ov-file) for guidelines.
 
 If you find issues or have suggestions, you can [contact us](https://py.ai/contact-us/).
 

@@ -1,5 +1,5 @@
 [project]
-name = "py-ai"
+name = "pyai-extract-summarize"
 version = "0.1.0"
 description = "Py.ai: AI-powered summarizer for PDFs, CSV/XLSX, and images"
 readme = "README.md"
@@ -28,7 +28,7 @@ dependencies = [
 
 [project.urls]
 Homepage = "https://py.ai"
-Repository = "https://github.com/cedsic/py-ai"
+Repository = "https://github.com/cedsic/pyai-extract-summarize"
 
 [build-system]
 requires = ["setuptools>=61.0", "wheel"]
